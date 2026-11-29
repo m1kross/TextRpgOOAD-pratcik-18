@@ -1,0 +1,1 @@
+"""Native desktop GUI presentation layer built with Tkinter/ttk."""
